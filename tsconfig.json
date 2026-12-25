@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"allowJs": true,
+		"maxNodeModuleJsDepth": 2,
+		"noEmit": true,
+		"skipLibCheck": true,
+		"types": ["bun-types"],
+		"lib": ["ES2022"]
+	},
+	// src/page/assets/page.js (the browser script) runs in its own program, tsconfig.page.json: the DOM
+	// lib clashes with bun types (Response) in the server code.
+	"include": ["src", "tests"],
+	"exclude": ["src/page/assets/page.js"]
+}

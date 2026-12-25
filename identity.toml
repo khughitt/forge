@@ -1,0 +1,26 @@
+# What this project is. ops-docs renders it into the identity region of README.md and
+# AGENTS.md. Reference: ops docs/project-guides.md (Identity records).
+name = "forge"
+aliases = []
+# At most 80 characters: this line sits in every agent session in every project.
+purpose = "Make familiar pet themes by picking images; the forgemaster fills in the rest"
+# One to three sentences, at most 400 characters: what it does and for whom.
+abstract = """
+Theme creation for familiar's agent pets as a short, playful session: a brief chat sets \
+the space, wide grids of generated characters and styles invite picks, and the \
+forgemaster fills in the cast and each member's six states, with text input optional \
+throughout. The successor to familiar-forge (forge 1), started fresh.
+"""
+# Documents that are the authority for what is built or decided; each must be tracked.
+authority = [
+    "docs/session.md",
+    "docs/runtime.md",
+]
+# Directories with their own identity.toml, README.md, and AGENTS.md.
+subsystems = []
+
+[documents]
+standard = 1
+
+[code]
+standard = 1

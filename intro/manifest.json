@@ -1,0 +1,18 @@
+[
+	{
+		"sha256": "5ef1d77a48842ec635e29eb25552b7304fa36777e5abfe74e3796c6e59e66359",
+		"caption": "The six states (idle, working, needs-input, needs-approval, error, done) drawn for six unlike subjects: a cactus, a rune stone, a cat, a teapot, a jellyfish and a moth. Every row reads as six distinct states at card size."
+	},
+	{
+		"sha256": "d9de1a6fafab1a4c9539178be176ff921bd5f20a605e0ea6a6c8f41f815ee543",
+		"caption": "One set of six characters drawn in six styles, one style per row: bold sticker, Game Boy green, watercolour storybook, 16-bit SNES sprite, two-colour linocut, and felt and clay."
+	},
+	{
+		"sha256": "383562bab60fcb61e30d5ab6c484dafc097a8f8d77e9aa6fe875239c216a8447",
+		"caption": "How many candidates one picture holds: 6, 9 or 16 characters per image, in two styles. Picking rounds use these grids, so a wide net of many candidates stays cheap."
+	},
+	{
+		"sha256": "f51ecdc524010282e5852a0f79d233f39586accb3ca081157e4c6d8f60b972cb",
+		"caption": "How states can be shown: a face plus props, a face only, or no face at all. The cactus is drawn all three ways, the teapot with a face plus props and with a face only. Faceless subjects need their own signals, which the forgemaster chooses for the theme."
+	}
+]
